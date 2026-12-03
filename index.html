@@ -237,14 +237,14 @@
       color: var(--ink);
       background: var(--blush);
     }
-    .face--front .face-frame { background: var(--wash); border: 1px solid var(--main); padding: 1.3rem 0.9rem 1rem; gap: 0.5rem; }
+    .face--front .face-frame { background: var(--wash); border: 1px solid var(--main); padding: 1.3rem 0.9rem 1rem; gap: 0.5rem; justify-content: center; }
     .phase { width: 38px; height: 38px; flex-shrink: 0; color: var(--main); }
     .front-star { position: absolute; color: var(--pink); }
     .fs1 { left: 10%; top: 19%; width: 9px;  height: 9px; }
     .fs2 { right: 11%; top: 29%; width: 12px; height: 12px; color: var(--terra); }
     .fs3 { left: 14%; top: 50%; width: 7px;  height: 7px; }
     .glyph { width: 52%; aspect-ratio: 1; margin-top: 0.6rem; color: var(--main); }
-    .card-name { font-weight: 400; font-size: 1.75rem; line-height: 1.05; margin-top: auto; color: var(--main); }
+    .card-name { font-weight: 400; font-size: 1.75rem; line-height: 1.05; margin-top: 0.7rem; color: var(--main); }
     .card-name--long { font-size: 1.3rem; }
     .card-meta { font-size: 0.86rem; line-height: 1.35; color: var(--muted); }
     .card-more { margin-top: 0.4rem; font-size: 0.82rem; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; color: var(--ink); }
@@ -437,6 +437,30 @@
 
     <ul class="deck">
 
+      <!-- BARCELONA -->
+      <li>
+        <button class="card" type="button" data-reading="abroad" aria-label="turn over a card">
+          <span class="card-inner">
+            <span class="face face--back" aria-hidden="true">
+              <span class="face-frame">
+                <svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg>
+                <span class="back-mark"><img src="alex-faraday-symbol.svg" alt="" /></span>
+              </span>
+            </span>
+            <span class="face face--front">
+              <span class="face-frame">
+                <svg class="phase" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                <svg class="front-star fs1 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs2 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs3 star" aria-hidden="true"><use href="#star"/></svg>
+                <svg class="glyph" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M38 70A22 22 0 0 1 82 70"/><path d="M60 40V30M38 48 31 41M82 48 89 41M28 64H19M92 64H101"/><path d="M12 82C30 72 48 74 62 80 76 72 94 70 108 78"/><path d="M20 96C40 88 76 88 100 96M28 108C46 102 74 102 92 108"/></svg>
+                <span class="card-name card-name--long">the girl code retreat: barcelona</span>
+                <span class="card-meta">4 nights of wild wellbeing<br />may 2027</span>
+                <span class="card-more">see the details</span>
+              </span>
+            </span>
+          </span>
+        </button>
+      </li>
+
       <!-- GIRL CODE -->
       <li>
         <button class="card" type="button" data-reading="girls" aria-label="turn over a card">
@@ -449,11 +473,11 @@
             </span>
             <span class="face face--front">
               <span class="face-frame">
-                <svg class="phase" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                <svg class="phase" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 2A18 18 0 0 1 20 38 9 18 0 0 0 20 2Z" fill="currentColor"/></svg>
                 <svg class="front-star fs1 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs2 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs3 star" aria-hidden="true"><use href="#star"/></svg>
                 <svg class="glyph" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="44" cy="86" r="11"/><circle cx="75" cy="90" r="10"/><path d="M44 75C46 58 54 44 62 30M75 80C72 62 66 46 62 30"/><path d="M62 30C70 22 84 22 90 28 82 36 70 36 62 30Z"/></svg>
                 <span class="card-name">girl code</span>
-                <span class="card-meta">online + in person<br />community</span>
+                <span class="card-meta">meet ups +<br />community events</span>
                 <span class="card-more">see the details</span>
               </span>
             </span>
@@ -473,7 +497,7 @@
             </span>
             <span class="face face--front">
               <span class="face-frame">
-                <svg class="phase" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 2A18 18 0 0 1 20 38 9 18 0 0 0 20 2Z" fill="currentColor"/></svg>
+                <svg class="phase" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 2A18 18 0 0 1 20 38Z" fill="currentColor"/></svg>
                 <svg class="front-star fs1 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs2 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs3 star" aria-hidden="true"><use href="#star"/></svg>
                 <svg class="glyph" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M34 60H86V72C86 88 74 96 60 96 46 96 34 88 34 72Z"/><path d="M86 64C99 64 99 83 86 81"/><path d="M26 104H94"/><path d="M50 50C44 42 56 36 50 26M62 50C56 40 68 34 62 22M74 50C68 42 80 36 74 28"/></svg>
                 <span class="card-name">the ritual</span>
@@ -497,35 +521,11 @@
             </span>
             <span class="face face--front">
               <span class="face-frame">
-                <svg class="phase" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 2A18 18 0 0 1 20 38Z" fill="currentColor"/></svg>
+                <svg class="phase" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="currentColor"/></svg>
                 <svg class="front-star fs1 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs2 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs3 star" aria-hidden="true"><use href="#star"/></svg>
                 <svg class="glyph" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 72H70V106H50Z"/><path d="M60 52C67 58 67 65 60 68 53 65 53 58 60 52Z"/><path d="M60 46C50 38 70 30 60 20 53 13 63 8 58 4"/><path d="M40 106H80"/></svg>
                 <span class="card-name">the pause</span>
                 <span class="card-meta">day retreat in london<br />feb 2027</span>
-                <span class="card-more">see the details</span>
-              </span>
-            </span>
-          </span>
-        </button>
-      </li>
-
-      <!-- BARCELONA -->
-      <li>
-        <button class="card" type="button" data-reading="abroad" aria-label="turn over a card">
-          <span class="card-inner">
-            <span class="face face--back" aria-hidden="true">
-              <span class="face-frame">
-                <svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg><svg class="back-star star"><use href="#star"/></svg>
-                <span class="back-mark"><img src="alex-faraday-symbol.svg" alt="" /></span>
-              </span>
-            </span>
-            <span class="face face--front">
-              <span class="face-frame">
-                <svg class="phase" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="currentColor"/></svg>
-                <svg class="front-star fs1 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs2 star" aria-hidden="true"><use href="#star"/></svg><svg class="front-star fs3 star" aria-hidden="true"><use href="#star"/></svg>
-                <svg class="glyph" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M38 70A22 22 0 0 1 82 70"/><path d="M60 40V30M38 48 31 41M82 48 89 41M28 64H19M92 64H101"/><path d="M12 82C30 72 48 74 62 80 76 72 94 70 108 78"/><path d="M20 96C40 88 76 88 100 96M28 108C46 102 74 102 92 108"/></svg>
-                <span class="card-name card-name--long">the girl code retreat: barcelona</span>
-                <span class="card-meta">4 nights of wild wellbeing<br />may 2027</span>
                 <span class="card-more">see the details</span>
               </span>
             </span>
