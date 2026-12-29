@@ -6,7 +6,7 @@
     ['the ritual', 'ritual.html'],
     ['root & reawaken', '', 'soon'],
     ['girl code', 'https://joingirlcode.com'],
-    ['girl code retreat', 'https://joingirlcode.com/retreat.html'],
+    ['the barcelona retreat', 'https://joingirlcode.com/retreat.html'],
     ['free gifts', 'free.html'],
     ['the inner circle', 'join.html']
   ];
