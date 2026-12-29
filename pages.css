@@ -217,3 +217,12 @@ footer .copy { width: 100%; opacity: .55; font-size: .82rem; }
 .box h2 { color: var(--pink); }
 .box p { color: #fff; }
 .menu .menu-foot, .menu nav a small { color: #fff; opacity: 1; }
+
+/* desktop: photo on the right, words on the left */
+@media (min-width: 900px) {
+  .hero--split { background: var(--cacao); }
+  .hero--split > .ph { left: 50%; }
+  .hero--split > .ph::after { background: linear-gradient(180deg, rgba(15,10,8,.45), rgba(15,10,8,.05) 30%, rgba(15,10,8,.05) 70%, rgba(20,12,8,.5)); }
+  .hero--split .hero-txt { width: 50%; max-width: none; margin: 0; padding-right: 3rem; padding-left: max(2.5rem, calc((100vw - 1120px) / 2 + 1.4rem)); align-self: center; padding-top: 6rem; padding-bottom: 4rem; }
+  .hero--split h1 { font-size: clamp(4.2rem, 7.5vw, 7.5rem); }
+}

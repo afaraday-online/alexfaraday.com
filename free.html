@@ -12,11 +12,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Lora:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="pages.css?v=5" />
+  <link rel="stylesheet" href="pages.css?v=6" />
   <style>
-    .calling h1 { font-size: clamp(2.6rem, 8vw, 5.2rem); line-height: 1; }
-    .calling h1 span { display: block; }
-    .calling h1 span:last-child { color: var(--pink); margin-top: .3em; }
+    .calling h1 { font-size: clamp(2.1rem, 6.4vw, 4.2rem); line-height: 1.02; }
+    .calling h1 span { display: block; opacity: 0; transform: translateY(16px); animation: rise .8s var(--ease) forwards; }
+    .calling h1 span:nth-child(1) { animation-delay: .15s; }
+    .calling h1 span:nth-child(2) { animation-delay: .95s; }
+    .calling h1 span:nth-child(3) { animation-delay: 1.75s; }
+    .calling h1 span:nth-child(4) { animation-delay: 2.55s; color: var(--pink); margin-top: .3em; }
+    @keyframes rise { to { opacity: 1; transform: none; } }
+    @media (min-width: 900px) { .calling h1 { font-size: clamp(2.2rem, 3.6vw, 3.4rem); } }
+    @media (prefers-reduced-motion: reduce) { .calling h1 span { opacity: 1; transform: none; } }
 
     .invite { background: var(--pink); color: var(--wine); padding-block: 4rem 5rem; text-align: center; scroll-margin-top: 0; }
     .invite-label { font: 700 clamp(2rem, 6vw, 3rem)/1.05 var(--ff-display); letter-spacing: -.02em; margin-bottom: 2.6rem; }
@@ -89,8 +95,8 @@
 </header>
 
 <main>
-  <section class="hero calling">
-    <div class="ph"><img src="two-girls.jpg" alt="two women smiling together in circle, journals and cacao in front of them" style="object-position: 40% 45%" /><div class="grain"></div></div>
+  <section class="hero hero--split calling">
+    <div class="ph"><img src="two-girls.jpg" alt="two women smiling together in circle, journals and cacao in front of them" style="object-position: 40% 18%" /><div class="grain"></div></div>
     <div class="wrap hero-txt">
       <span class="label" style="color:var(--cream)">psst. you found us.</span>
       <h1>
