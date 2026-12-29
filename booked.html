@@ -12,47 +12,40 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="pages.css?v=4" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Lora:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pages.css?v=5" />
   <style>
-    .booked { display: grid; gap: 2.5rem; padding-block: 1.5rem 4.5rem; align-items: start; }
-    @media (min-width: 900px) { .booked { grid-template-columns: minmax(0, 1fr) minmax(0, 470px); gap: 4.5rem; padding-block: 3rem 6rem; } }
-    .paid { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.92rem; font-weight: 500; padding: 0.35rem 1.1rem; border-radius: 999px; background: #E6EFDF; color: #3F5F33; margin-bottom: 1.2rem; }
-    .last-step { margin-top: 1.6rem; background: #FBEBDD; border-left: 4px solid var(--band); border-radius: 0 16px 16px 0; padding: 1.2rem 1.4rem; max-width: 32rem; }
-    .last-step h2 { font-size: 1.6rem; margin-bottom: 0.4rem; color: var(--main); font-style: normal; }
-    .last-step p { color: var(--ink); }
-    .signup h3 .step { display: block; font-family: var(--ff-body); font-size: 0.82rem; letter-spacing: 0.12em; color: var(--band); margin-bottom: 0.3rem; }
+    .paid { display: inline-block; font: 700 .72rem var(--ff-body); letter-spacing: .16em; text-transform: uppercase !important; padding: .5rem 1rem; border-radius: 999px; background: var(--orange); color: #fff; margin-bottom: 1.2rem; }
+    .last-step { margin-top: 1.6rem; background: var(--pink); color: #fff; padding: 1.2rem 1.4rem; max-width: 32rem; }
+    .last-step h2 { font-size: 1.6rem; margin-bottom: .4rem; color: var(--wine); }
+    .signup h3 .step { display: block; font: 700 .72rem var(--ff-body); letter-spacing: .16em; text-transform: uppercase !important; color: var(--pink-d); margin-bottom: .4rem; }
   </style>
 </head>
-<body class="p-ritual">
+<body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="star" viewBox="0 0 24 24"><path d="M12 0 Q12 12 24 12 Q12 12 12 24 Q12 12 0 12 Q12 12 12 0 Z"/></symbol>
-  </defs>
-</svg>
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="index.html">alex faraday</a>
+    <button class="burger" type="button" aria-label="open menu" aria-controls="site-menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
 
-<div class="wrap">
-  <header class="topbar">
-    <a href="index.html" aria-label="alex faraday home"><img src="alex-faraday-symbol.svg" alt="" /></a>
-    <a href="https://www.instagram.com/alexfaraday_/" target="_blank" rel="noopener">@alexfaraday_</a>
-  </header>
-
-  <main class="booked">
-    <div>
-      <span class="paid">✓ payment received</span>
-      <h1>you're booked!</h1>
-      <p class="lead">thank you for booking the ritual. i can't wait to sit with you on sunday 28 february.</p>
-      <div class="last-step">
-        <h2>one last step</h2>
-        <p><strong>pop your name and email in here so i can send you your zoom link.</strong> this is how your confirmation and joining details reach you. if you skip it, your link won't arrive.</p>
+<main>
+  <section class="hero">
+    <div class="ph"><img src="candles-petals.jpg" alt="" style="object-position: 50% 60%" /><div class="grain"></div></div>
+    <div class="wrap hero-txt two-col" style="align-items:end">
+      <div>
+        <span class="paid">✓ payment received</span>
+        <h1>you're booked!</h1>
+        <p class="lead">thank you for booking the ritual. i can't wait to sit with you on sunday 28 february.</p>
+        <div class="last-step">
+          <h2>one last step</h2>
+          <p><strong>pop your name and email in here so i can send you your zoom link.</strong> this is how your confirmation and joining details reach you. if you skip it, your link won't arrive.</p>
+        </div>
       </div>
-    </div>
-
-    <div class="signup" style="justify-self: center; width: 100%">
-      <div class="signup-inner">
+      <div class="signup" style="justify-self:end">
         <form data-ml="booked">
-          <h3><span class="step">STEP 2 OF 2</span>where shall i send your zoom link?</h3>
+          <h3><span class="step">step 2 of 2</span>where shall i send your zoom link?</h3>
           <div class="field"><label for="b-name">first name</label><input id="b-name" name="fields[name]" autocomplete="given-name" required /></div>
           <div class="field"><label for="b-email">email</label><input id="b-email" type="email" name="fields[email]" autocomplete="email" required /></div>
           <label class="consent"><input type="checkbox" required /> i'm happy to get emails from alex about the ritual</label>
@@ -65,14 +58,23 @@
         </div>
       </div>
     </div>
-  </main>
-</div>
+  </section>
+</main>
 
 <footer>
-  <img src="alex-faraday-symbol.svg" alt="" />
-  <p>© 2026 alex faraday &nbsp;·&nbsp; <a href="index.html">alexfaraday.com</a></p>
+  <div class="wrap">
+    <a class="logo" href="index.html">alex faraday</a>
+    <nav>
+      <a href="ritual.html">the ritual</a>
+      <a href="https://joingirlcode.com/retreat.html" target="_blank" rel="noopener">retreat</a>
+      <a href="join.html">the inner circle</a>
+      <a href="https://www.instagram.com/alexfaraday_/" target="_blank" rel="noopener">@alexfaraday_</a>
+    </nav>
+    <p class="copy">© 2026 alex faraday</p>
+  </div>
 </footer>
 
 <script src="ml.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
