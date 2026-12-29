@@ -218,14 +218,15 @@ footer .copy { width: 100%; opacity: .55; font-size: .82rem; }
 .box p { color: #fff; }
 .menu .menu-foot, .menu nav a small { color: #fff; opacity: 1; }
 
-/* desktop: photo on the right, words on the left */
+/* desktop: full-bleed photo, words bottom-left over a soft dark fade */
 @media (min-width: 900px) {
-  .hero--split { background: var(--cacao); }
-  .hero--split > .ph { left: 50%; }
-  .hero--split > .ph::after { background: linear-gradient(180deg, rgba(15,10,8,.45), rgba(15,10,8,.05) 30%, rgba(15,10,8,.05) 70%, rgba(20,12,8,.5)); }
-  .hero--split .hero-txt { width: 50%; max-width: none; margin: 0; padding-right: 3rem; padding-left: max(2.5rem, calc((100vw - 1120px) / 2 + 1.4rem)); align-self: center; padding-top: 6rem; padding-bottom: 4rem; }
+  .hero--split > .ph img { object-position: var(--dpos, 50% 40%) !important; filter: saturate(.85) contrast(1.1) brightness(.9); }
+  .hero--split > .ph::after { background: linear-gradient(90deg, rgba(15,10,8,.6) 0%, rgba(15,10,8,.3) 38%, transparent 65%), linear-gradient(180deg, rgba(15,10,8,.3), transparent 22%); }
+  .hero--split .hero-txt { align-self: flex-end; padding-bottom: 4.5rem; }
+  .hero--split .hero-txt > * { max-width: 560px; }
   .hero--split h1 { font-size: clamp(4.2rem, 7.5vw, 7.5rem); }
 }
+
 .roles { font: italic 500 clamp(.98rem, 2.6vw, 1.25rem)/1.4 var(--ff-display); color: var(--pink); margin: 1.1rem 0 1rem; }
 /* forms sitting on a coloured band keep dark text inside the cream box */
 .band .signup, .band .signup p, .band .signup .body { color: var(--ink); }
