@@ -227,3 +227,7 @@ footer .copy { width: 100%; opacity: .55; font-size: .82rem; }
   .hero--split h1 { font-size: clamp(4.2rem, 7.5vw, 7.5rem); }
 }
 .roles { font: italic 500 clamp(.98rem, 2.6vw, 1.25rem)/1.4 var(--ff-display); color: var(--pink); margin: 1.1rem 0 1rem; }
+/* forms sitting on a coloured band keep dark text inside the cream box */
+.band .signup, .band .signup p, .band .signup .body { color: var(--ink); }
+.band .signup .form-error { color: var(--red); }
+.band .signup { box-shadow: 0 24px 40px -24px rgba(40,8,12,.6); }
