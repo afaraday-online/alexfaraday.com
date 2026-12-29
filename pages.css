@@ -226,3 +226,4 @@ footer .copy { width: 100%; opacity: .55; font-size: .82rem; }
   .hero--split .hero-txt { width: 50%; max-width: none; margin: 0; padding-right: 3rem; padding-left: max(2.5rem, calc((100vw - 1120px) / 2 + 1.4rem)); align-self: center; padding-top: 6rem; padding-bottom: 4rem; }
   .hero--split h1 { font-size: clamp(4.2rem, 7.5vw, 7.5rem); }
 }
+.roles { font: italic 500 clamp(.98rem, 2.6vw, 1.25rem)/1.4 var(--ff-display); color: var(--pink); margin: 1.1rem 0 1rem; }

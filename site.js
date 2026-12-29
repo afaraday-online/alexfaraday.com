@@ -2,6 +2,7 @@
 (function () {
   var links = [
     ['home', 'index.html'],
+    ['about me', 'index.html#about'],
     ['the ritual', 'ritual.html'],
     ['root & reawaken', '', 'soon'],
     ['girl code', 'https://joingirlcode.com'],
