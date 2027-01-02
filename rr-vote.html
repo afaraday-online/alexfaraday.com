@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>thank you · root &amp; reawaken · alex faraday</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="favicon.ico?v=3" sizes="any" />
+  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Lora:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="pages.css?v=8" />
+  <style>
+    .vote-msg{display:none}
+    .vote-msg.on{display:block}
+    .rr-tag{display:inline-block;font:700 .72rem var(--ff-body);letter-spacing:.16em;padding:.5rem 1rem;border-radius:999px;background:var(--pink);color:#fff;margin-bottom:1.2rem}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="index.html">alex faraday</a>
+    <button class="burger" type="button" aria-label="open menu" aria-controls="site-menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="ph"><img src="candles-petals.jpg" alt="" style="object-position: 50% 60%" /><div class="grain"></div></div>
+    <div class="wrap hero-txt">
+      <div>
+        <span class="rr-tag">root &amp; reawaken · sat 10 april</span>
+        <div class="vote-msg" data-v="yes">
+          <h1>yay, you're interested!</h1>
+          <p class="lead">thank you lovely. you'll be the first to know when spaces open, so keep an eye on your inbox x</p>
+        </div>
+        <div class="vote-msg" data-v="maybe">
+          <h1>love a maybe.</h1>
+          <p class="lead">thank you lovely. i'll send you all the details soon so you can decide. no pressure at all x</p>
+        </div>
+        <div class="vote-msg" data-v="no">
+          <h1>next time.</h1>
+          <p class="lead">thank you for letting me know. r&amp;r comes round every 6 months, so i'll save you a spot next time x</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="index.html">alex faraday</a>
+    <nav>
+      <a href="ritual.html">the ritual</a>
+      <a href="https://joingirlcode.com/retreat.html" target="_blank" rel="noopener">the retreat</a>
+      <a href="join.html">the inner circle</a>
+      <a href="https://www.instagram.com/alexfaraday_/" target="_blank" rel="noopener">@alexfaraday_</a>
+    </nav>
+    <p class="copy">© 2027 alex faraday</p>
+  </div>
+</footer>
+<script>
+(function(){var v=(new URLSearchParams(location.search).get('v')||'yes').toLowerCase();
+var m=document.querySelector('.vote-msg[data-v="'+v+'"]')||document.querySelector('.vote-msg[data-v="yes"]');m.classList.add('on');})();
+</script>
+<script src="site.js"></script>
+</body>
+</html>
